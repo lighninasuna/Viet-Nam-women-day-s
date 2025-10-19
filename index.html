@@ -1080,7 +1080,7 @@
                 document.getElementById(node).appendChild(dust);
             }
 
-            // yes, I'm doing it manually to get the effect I want.. can be easily changed to render randomly
+           
             [[130, 132, 150, 152, .15, 2.5, .1, 'sub'],
             [65, 63, 300, 299, .5, 2, .2, 'sub'],
             [70, 70, 150, 150, .45, 2, .5],
@@ -1126,15 +1126,15 @@
             }
         }
         function funcTimeoutLetter() {
-            indexText = 0; // Reset indexText
-            textLetter.textContent = ''; // Xóa nội dung hiện tại của textLetter
+            indexText = 0; 
+            textLetter.textContent = ''; 
             clearInterval(timoutTextLetter);
             timoutTextLetter = setInterval(() => {
                 textCharLetter();
             }, 200)
         }
 
-        // chữ của thư bạn muốn gửi
+       
         let indexTextContent = 0;
         let textLetterContent = document.querySelector('.contentLetter');
         const textLetterP = "Hôm nay là ngày 20/10, các bạn nam LK21 tụi mình chúc các bạn luôn hạnh phúc và gặp nhiều may mắn trong cuộc sống nhá. Hãy luôn giữ mãi nụ cười trên môi và thành công trên chính con đường của mình nha. 'From boys LK21 with love'";
@@ -1151,8 +1151,8 @@
             }
         }
         function funcTimeoutLetterContent() {
-            indexTextContent = 0; // Reset indexTextContent
-            textLetterContent.textContent = ''; // Xóa nội dung hiện tại của textLetter
+            indexTextContent = 0; 
+            textLetterContent.textContent = ''; 
             clearInterval(timoutTextLetterContent);
             timoutTextLetterContent = setInterval(() => {
                 textCharLetterContent();
